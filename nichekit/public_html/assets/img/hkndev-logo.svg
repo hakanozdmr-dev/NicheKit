@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- Minimal geometric 'H' icon -->
+  <rect x="10" y="15" width="8" height="30" fill="#4f46e5" rx="2"/>
+  <rect x="28" y="15" width="8" height="30" fill="#4f46e5" rx="2"/>
+  <rect x="18" y="26" width="10" height="8" fill="#4f46e5"/>
+  <!-- Typography for HKNDEV -->
+  <text x="50" y="38" font-family="'DM Sans', sans-serif" font-weight="700" font-size="28" fill="#1e293b" letter-spacing="2">HKNDEV</text>
+</svg>

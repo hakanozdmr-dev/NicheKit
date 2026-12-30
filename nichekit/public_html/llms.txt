@@ -1,0 +1,16 @@
+# NicheKit by HKNDEV
+
+NicheKit is an all-in-one cloud-based Point of Sale (POS), inventory management, and customer relationship management (CRM) software tailored for small retail businesses, boutiques, and salons.
+
+## Key Features
+- Smart CRM: Track customer purchase history and lifetime value.
+- Automated Inventory: Real-time stock updates and low-stock alerts.
+- Mobile-First POS: Process sales directly from mobile devices or tablets.
+
+## Key Pages
+- Home: https://hkndev.com/
+- Login: https://hkndev.com/login
+- Register: https://hkndev.com/register
+- About: https://hkndev.com/about
+- Terms: https://hkndev.com/terms
+- Contact: https://hkndev.com/contact
