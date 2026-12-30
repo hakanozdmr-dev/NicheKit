@@ -61,3 +61,12 @@ Never commit `config.php`, real credentials, production database exports, custom
 ## License
 
 All rights reserved unless a separate license is added by the project owner. No permission to redistribute or commercially reuse the source is granted by this README.
+
+
+
+<img width="1893" height="904" alt="Ekran görüntüsü 2026-12-30 122738" src="https://github.com/user-attachments/assets/bb92454e-e003-4d38-9b8f-d535d59d4dc2" />
+<img width="1895" height="900" alt="Ekran görüntüsü 2026-12-30 125148" src="https://github.com/user-attachments/assets/56d9dd20-5b25-4ada-9362-91c5e2651034" />
+<img width="1907" height="900" alt="Ekran görüntüsü 2026-12-30 125009" src="https://github.com/user-attachments/assets/48817731-fb76-4f79-bc63-9503be90ad1a" />
+<img width="1907" height="892" alt="Ekran görüntüsü 2026-12-30 124837" src="https://github.com/user-attachments/assets/2b310fd6-c152-4e33-868c-e1510ffcf3e6" />
+<img width="1915" height="901" alt="Ekran görüntüsü 2026-12-30 124712" src="https://github.com/user-attachments/assets/b0ffbb82-845d-49b7-a698-b1b13f970539" />
+
